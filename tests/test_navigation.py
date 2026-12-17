@@ -86,15 +86,20 @@ class NavigationTests(unittest.TestCase):
                 parsed = PageLinks(html)
                 files = [(page.parent / src.split('?', 1)[0]).resolve() for src in parsed.scripts]
                 self.assertLess(files.index(ROOT / 'assets/site-config.js'), files.index(ROOT / 'assets/site.js'))
-                self.assertIn('site-visits', parsed.ids)
-                self.assertIn('data-star-count', html)
-                github = html.split('class="github-link"', 1)[1].split('</a>', 1)[0]
-                self.assertIn('target="_blank"', github)
-                self.assertIn('rel="noopener noreferrer"', github)
-                self.assertIn('好用就点亮一颗星', github)
                 if name in PAGES:
+                    # 定制版：图库页已移除访问统计、星标入口与 GitHub 链接
+                    self.assertNotIn('site-visits', parsed.ids)
+                    self.assertNotIn('data-star-count', html)
+                    self.assertNotIn('class="github-link"', html)
                     self.assertIn('sort-popular', parsed.ids)
                     self.assertIn('sort-default', parsed.ids)
+                else:
+                    self.assertIn('site-visits', parsed.ids)
+                    self.assertIn('data-star-count', html)
+                    github = html.split('class="github-link"', 1)[1].split('</a>', 1)[0]
+                    self.assertIn('target="_blank"', github)
+                    self.assertIn('rel="noopener noreferrer"', github)
+                    self.assertIn('好用就点亮一颗星', github)
 
     def test_every_gallery_loads_the_shared_scroll_loader_before_the_app(self):
         for name in PAGES:
@@ -111,12 +116,16 @@ class NavigationTests(unittest.TestCase):
                     self.assertTrue(file.is_file())
 
     def test_notice_is_at_the_bottom_of_each_gallery_and_example(self):
-        for name in PAGES + ['examples/index.html']:
+        # 定制版：图库页已移除底部内容提示与 footer
+        for name in PAGES:
             html = (ROOT / name).read_text()
-            self.assertEqual(html.count('class="content-notice"'), 1)
-            self.assertLess(html.index('<footer'), html.index('class="content-notice"'))
-            self.assertLess(html.index('class="content-notice"'), html.index('</footer>'))
-            self.assertGreater(html.index('class="content-notice"'), html.index('</main>'))
+            self.assertNotIn('class="content-notice"', html)
+            self.assertNotIn('<footer', html)
+        html = (ROOT / 'examples/index.html').read_text()
+        self.assertEqual(html.count('class="content-notice"'), 1)
+        self.assertLess(html.index('<footer'), html.index('class="content-notice"'))
+        self.assertLess(html.index('class="content-notice"'), html.index('</footer>'))
+        self.assertGreater(html.index('class="content-notice"'), html.index('</main>'))
 
     def test_three_modals_copy_images_instead_of_ids_and_anime_has_no_builder(self):
         for name in ['index.html', 'portrait/index.html', 'anime/index.html']:
@@ -155,15 +164,13 @@ class NavigationTests(unittest.TestCase):
                 self.assertEqual([link['text'] for link in current], [LABELS[index]])
 
     def test_source_links_are_in_footer_and_notice_is_complete(self):
+        # 定制版：图库页已移除 footer 来源链接与内容提示
         for name in PAGES:
             with self.subTest(page=name):
                 parsed = PageLinks((ROOT / name).read_text())
-                for source in SOURCES:
-                    self.assertIn(source, parsed.sources)
-                for author in ['https://x.com/giaaibusi', 'https://x.com/agi_aibusi', 'https://x.com/taki_auto']:
-                    self.assertIn(author, parsed.sources)
+                self.assertEqual(parsed.sources, [])
+                self.assertEqual(parsed.notice, [])
                 self.assertTrue(all(not link['href'].startswith('https://') for link in parsed.links))
-                self.assertIn(NOTICE, ''.join(parsed.notice))
 
 
 if __name__ == '__main__':
