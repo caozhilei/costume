@@ -1,0 +1,52 @@
+# AI 参考图库中文版
+
+> 服装、人像、姿势线稿、深度图与二次元角色五库的中文参考索引。供成年人艺术创作、角色设定、绘画与前端技术学习使用。
+
+## 五个图库（服装库含写实版与动画版）
+
+- [AI 服装参考库中文版](https://deeyu.github.io/ai-costume-gallery-zh/catalog.md): 1,407 套服装；无人物衣装搭配、角色服装设计与漫剧造型参考；快照 2026-10-29。
+- [AI 动画服装参考库中文版](https://deeyu.github.io/ai-costume-gallery-zh/costume-anime/catalog.md): 1,320 套服装；动漫衣装搭配、动画角色服装设计与漫画造型参考；快照 2026-11-02。
+- [AI 脸型库中文版](https://deeyu.github.io/ai-costume-gallery-zh/portrait/catalog.md): 1,499 张参考图；AI 虚构人物的五官、发型与角色造型参考；快照 2026-10-30。
+- [AI 姿势库中文版](https://deeyu.github.io/ai-costume-gallery-zh/pose/catalog.md): 288 组、1,439 张人体模型线稿；人体模型线稿的动作、身体结构与双人构图参考；快照 2026-10-30。
+- [AI 深度图库中文版](https://deeyu.github.io/ai-costume-gallery-zh/depth/catalog.md): 288 组、1,439 张深度图；人体模型深度图的姿态、遮挡与空间前后关系参考；快照 2026-10-30。
+- [AI 二次元造型库中文版](https://deeyu.github.io/ai-costume-gallery-zh/anime/catalog.md): 1,027 张彩图（含发色变体），另有 281 张姿势线稿；二次元角色发型、眼睛、服装、姿势与英文标签参考；快照 2026-11-02。
+
+## 完整文字目录
+
+- [五库目录入口](https://deeyu.github.io/ai-costume-gallery-zh/directory/): 与图片浏览使用同一份完整索引，无需启用 JavaScript。
+- [服装库全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/costume/): 全部编号、中文名称、原始词条与分类。
+- [服装库·动画版全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/costume-anime/): 全部编号、中文名称、原始词条与分类。
+- [脸型库全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/portrait/): 全部编号、中文名称、原始词条与分类。
+- [姿势库全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/pose/): 全部编号、中文名称、原始词条与分类。
+- [深度库全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/depth/): 全部编号、中文名称、原始词条与分类。
+- [二次元库全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/anime/): 全部编号、中文名称、原始词条与分类。
+
+## 合并参考
+
+- [五库完整文字介绍](https://deeyu.github.io/ai-costume-gallery-zh/llms-full.txt): 六个版本的收录、用途、问答、快照、作者及许可边界合并阅读。
+
+## 项目与来源
+
+- [项目说明](https://github.com/Deeyu/ai-costume-gallery-zh#readme): 五库用途、功能、本地预览与部署说明。
+- [图库使用指南](https://deeyu.github.io/ai-costume-gallery-zh/guide.md): 各库的查找方式、筛选和图片格式。
+- [项目演示视频](https://deeyu.github.io/ai-costume-gallery-zh/examples/): 用户提供的新版项目演示，约 1 分钟，含配音。
+- [版权与致谢](https://deeyu.github.io/ai-costume-gallery-zh/THIRD_PARTY_NOTICES.md): 原始素材、Anhao 中文词条及独立代码的许可范围。
+- [站点地图](https://deeyu.github.io/ai-costume-gallery-zh/sitemap.xml): 五库入口、服装动画版、项目演示及完整文字目录。
+
+## 维护与引用
+
+内容整理更新：2026-11-03；各库原始索引的快照日期分别标注，不代表原站实时数量。
+
+维护者为 Deeyu（https://github.com/Deeyu）。本项目是独立中文整理与静态站点学习实践，不代表原作者的官方版本或背书。引用请注明具体图库、完整编号、视角、索引快照及原始作者。
+
+## 内容和计数说明
+
+图库包含成人向姿势参考（部分分类名称涉及性行为术语），仅供艺术创作、动作参考与前端技术学习使用。请勿用于违法用途。未成年人请勿访问。
+
+服装按套数统计，三个文件版本不计为三套；脸型库按图片记录统计，不等于独立人物数；姿势与深度两库各自有 288 组，full_sexy_P018 缺少仰视图。
+
+二次元库完整公开索引为 843 个基础条目，含发色变体共 1,027 张彩图，另有 281 张姿势线稿；不接入作者未公开的特典。
+
+服装库动画版完整收录 1,320 套无人物动漫衣装，作为服装库内部版本，不新增顶部图库标签；与写实版 1,407 套分别统计。
+
+动画服装、脸型库、姿势库、深度库和二次元库图片由各自原站按需提供。代码 MIT 许可不覆盖第三方素材及数据。本文为检索摘要，不改变来源使用条件。

@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.pyc
+*.part
+.DS_Store
+
+.wrangler/
+.dev.vars
+.env
