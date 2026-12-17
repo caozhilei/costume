@@ -5,7 +5,7 @@ const {runInNewContext} = require('node:vm');
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-async function loadBrowser(folder, search = '') {
+async function loadBrowser(folder, search = '', hideAdult = false) {
   const nodes = new Map();
   const document = {activeElement: {tagName: 'BODY'}, addEventListener() {}, querySelector: () => null};
   function createElement(tag) {
@@ -39,11 +39,24 @@ async function loadBrowser(folder, search = '') {
     console
   };
   runInNewContext(readFileSync(join(__dirname, '../pose/catalog.js'), 'utf8'), context);
-  await runInNewContext(readFileSync(join(__dirname, '..', folder, 'app.js'), 'utf8'), context);
+  let appSource = readFileSync(join(__dirname, '..', folder, 'app.js'), 'utf8');
+  if (!hideAdult) appSource = appSource.replace('const HIDE_ADULT_SYSTEMS = true;', 'const HIDE_ADULT_SYSTEMS = false;');
+  await runInNewContext(appSource, context);
   return {node: document.getElementById, url: () => savedURL};
 }
 
 for (const folder of ['pose', 'depth']) {
+  test(`${folder}：产品配置隐藏成人向体系并阻止 URL 直达`, async () => {
+    const ui = await loadBrowser(folder, '', true);
+    const values = ui.node('systems').children.map(button => button.dataset.value);
+    assert.equal(values.length, 2);
+    assert.ok(!values.includes('全身单人・性感系'));
+    assert.ok(!values.includes('双人缠绵'));
+    const redirected = await loadBrowser(folder, '?system=' + encodeURIComponent('双人缠绵'), true);
+    assert.notEqual(redirected.node('adult-warning').open, true);
+    assert.ok(!redirected.url().includes(encodeURIComponent('双人缠绵')));
+    assert.match(redirected.node('status').textContent, /73 组 · 365 张/);
+  });
   test(`${folder}：两个成人向标签有标识，每次进入均须确认，退出不提醒`, async () => {
     const ui = await loadBrowser(folder);
     const system = name => ui.node('systems').children.find(button => button.dataset.value === name);
