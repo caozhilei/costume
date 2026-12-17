@@ -2,21 +2,21 @@
 
 为 AI 绘画、角色设计和漫剧分镜挑选参考图。这里有**服装、脸型、姿势、深度和二次元**五个图库，可按中文关键词或编号查找，打开大图后复制或下载所需素材。
 
-**[打开在线图库](https://deeyu.github.io/ai-costume-gallery-zh/)** · [观看项目演示](#项目演示) · [查找全部条目](https://deeyu.github.io/ai-costume-gallery-zh/directory/)
+**[打开在线图库](https://caozhilei.github.io/costume/)** · [观看项目演示](#项目演示) · [查找全部条目](https://caozhilei.github.io/costume/directory/)
 
 ## 项目演示
 
-https://github.com/user-attachments/assets/63ec6229-0037-446f-a8cb-7afd0783feac
+https://caozhilei.github.io/costume/
 
 ## 选哪个图库？
 
 | 图库 | 适合找什么 | 收录 | 在线入口 |
 | --- | --- | --- | --- |
-| [服装库](#costume-library) | 不含人物的衣装搭配、颜色、材质 | 写实 1,407 套，动画 1,320 套 | [写实版](https://deeyu.github.io/ai-costume-gallery-zh/) · [动画版](https://deeyu.github.io/ai-costume-gallery-zh/costume-anime/) |
-| [脸型库](#portrait-library) | 虚构人物的五官、发型和整体造型 | 1,499 张参考图 | [打开脸型库](https://deeyu.github.io/ai-costume-gallery-zh/portrait/) |
-| [姿势库](#pose-library) | 动作线稿、关节结构和构图视角 | 288 组、1,439 张线稿 | [打开姿势库](https://deeyu.github.io/ai-costume-gallery-zh/pose/) |
-| [深度库](#depth-library) | 肢体遮挡、透视和空间远近 | 288 组、1,439 张深度图 | [打开深度库](https://deeyu.github.io/ai-costume-gallery-zh/depth/) |
-| [二次元库](#anime-library) | 动漫发型、眼睛、衣装、姿势和英文标签 | 843 个基础条目 | [打开二次元库](https://deeyu.github.io/ai-costume-gallery-zh/anime/) |
+| [服装库](#costume-library) | 不含人物的衣装搭配、颜色、材质 | 写实 1,407 套，动画 1,320 套 | [写实版](https://caozhilei.github.io/costume/) · [动画版](https://caozhilei.github.io/costume/costume-anime/) |
+| [脸型库](#portrait-library) | 虚构人物的五官、发型和整体造型 | 1,499 张参考图 | [打开脸型库](https://caozhilei.github.io/costume/portrait/) |
+| [姿势库](#pose-library) | 动作线稿、关节结构和构图视角 | 288 组、1,439 张线稿 | [打开姿势库](https://caozhilei.github.io/costume/pose/) |
+| [深度库](#depth-library) | 肢体遮挡、透视和空间远近 | 288 组、1,439 张深度图 | [打开深度库](https://caozhilei.github.io/costume/depth/) |
+| [二次元库](#anime-library) | 动漫发型、眼睛、衣装、姿势和英文标签 | 843 个基础条目 | [打开二次元库](https://caozhilei.github.io/costume/anime/) |
 
 **怎么取图？** 进入对应图库，选分类或输入关键词，点击卡片查看大图，再选择「复制图片」或下载。各库的搜索、筛选和图片格式见[使用指南](guide.md)。
 
